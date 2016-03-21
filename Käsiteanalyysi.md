@@ -1,0 +1,5 @@
+Taulut: 
+
+* Rahtitiedot 
+* Kuljettaja 
+* Tavara
