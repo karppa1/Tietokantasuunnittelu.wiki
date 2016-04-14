@@ -23,7 +23,3 @@ Kuljetuksissa on mukana myös ns. erikoisrahteja (esim. PV ja ITL), joiden purka
 
 ### Toimintoja joita on hyvä olla: 
 1.	Rahdin sisällön (rahtikirjan numero/ID, materiaalin toimittaja) hallinta. 
-
-## 4. Muut ominaisuudet
-// -- vaiheessa...
-Suorituskyky: vasteajat perus-PC:llä (Windows 7, jossa 4GB RAM ja 3 GHz:n prosessori n. 10000 rivin tietomäärällä) alle 1 sekunti. Käytettävyys: Järjestelmää on pystyttävä käyttämään häiriöttömästi ja yhtäaikaisesti 5-10 verkkoon liitetyllä tietokoneella. Arvosana asteikolla 1-3 pitää olla vähintään 3 (testaajana toimeksiantaja). 
